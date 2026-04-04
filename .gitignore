@@ -1,0 +1,17 @@
+# SQLite database (obtain from course Box link; required for Docker build)
+BookstoreAPI/Bookstore.sqlite
+
+# .NET
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Node / Vite
+bookstore-client/node_modules/
+bookstore-client/dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
